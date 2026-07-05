@@ -1,0 +1,81 @@
+# depslib dependency file v1.0
+1781183893 source:e:\tictoe game\tictoe\main.cpp
+	"Game.h"
+	"FileManager.h"
+
+1781183436 source:e:\tictoe game\tictoe\board.cpp
+	"Board.h"
+	<iostream>
+
+1781183637 source:e:\tictoe game\tictoe\filemanager.cpp
+	"FileManager.h"
+	<iostream>
+	<fstream>
+
+1781183876 source:e:\tictoe game\tictoe\game.cpp
+	"Game.h"
+	<iostream>
+	"FileManager.h"
+
+1781183194 source:e:\tictoe game\tictoe\humanplayer.cpp
+	"HumanPlayer.h"
+	<iostream>
+
+1781183184 e:\tictoe game\tictoe\humanplayer.h
+	"Player.h"
+
+1781183157 e:\tictoe game\tictoe\player.h
+	<string>
+
+1781183174 source:e:\tictoe game\tictoe\player.cpp
+	"Player.h"
+
+1781183417 e:\tictoe game\tictoe\board.h
+
+1781183627 e:\tictoe game\tictoe\filemanager.h
+	<string>
+
+1781183490 e:\tictoe game\tictoe\game.h
+	"Board.h"
+	"HumanPlayer.h"
+
+1781183436 source:e:\tictoe gui\gui\board.cpp
+	"Board.h"
+	<iostream>
+
+1781183417 e:\tictoe gui\gui\board.h
+
+1781183637 source:e:\tictoe gui\gui\filemanager.cpp
+	"FileManager.h"
+	<iostream>
+	<fstream>
+
+1781183627 e:\tictoe gui\gui\filemanager.h
+	<string>
+
+1781184315 source:e:\tictoe gui\gui\game.cpp
+	"Game.h"
+	<iostream>
+	"FileManager.h"
+	<stdexcept>
+
+1781183490 e:\tictoe gui\gui\game.h
+	"Board.h"
+	"HumanPlayer.h"
+
+1781183184 e:\tictoe gui\gui\humanplayer.h
+	"Player.h"
+
+1781183157 e:\tictoe gui\gui\player.h
+	<string>
+
+1781183194 source:e:\tictoe gui\gui\humanplayer.cpp
+	"HumanPlayer.h"
+	<iostream>
+
+1781260306 source:e:\tictoe gui\gui\main.cpp
+	<windows.h>
+
+1781183174 source:e:\tictoe gui\gui\player.cpp
+	"Player.h"
+
